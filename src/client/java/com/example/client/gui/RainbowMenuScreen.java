@@ -193,3 +193,14 @@ private void drawPreviewText(GuiGraphics gui, String text, int x, int y) {
     for (int i = 0; i < text.length(); i++) {
         float hue = ((time % 3000L) / 3000.0f - (i * 0.04f)) % 1.0f;
         if (hue < 0) hue += 1.0f;
+        int rgb = Color.HSBtoRGB(hue, 0.85f, 1.0f) & 0xFFFFFF;
+        String ch = String.valueOf(text.charAt(i));
+        gui.drawString(this.font, ch, curX, y, 0xFF000000 | rgb);
+        curX += this.font.width(ch);
+    }
+}
+
+@Override
+public boolean isPauseScreen() {
+    return false;
+}
