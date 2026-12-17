@@ -204,3 +204,4 @@ private void drawPreviewText(GuiGraphics gui, String text, int x, int y) {
 public boolean isPauseScreen() {
     return false;
 }
+}
