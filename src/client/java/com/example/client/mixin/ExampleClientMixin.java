@@ -36,4 +36,4 @@ private void addRainbowPrefix(PlayerListEntry entry, CallbackInfoReturnable<Text
         cir.setReturnValue(result);
     }
 }
-    
+}    
