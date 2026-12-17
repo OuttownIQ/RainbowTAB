@@ -37,3 +37,4 @@ private void addRainbowPrefix(PlayerInfo entry, CallbackInfoReturnable<Component
         cir.setReturnValue(result);
     }
 }
+}
